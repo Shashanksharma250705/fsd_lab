@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Class Timetable - ABES Engineering College</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background: #fff;
+    }
+    h2, h3 {
+      text-align: center;
+      margin: 0;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      font-size: 11px;
+      text-align: center;
+    }
+    th, td {
+      border: 1px solid #000;
+      padding: 5px;
+    }
+    th {
+      background: #f2f2f2;
+    }
+    .highlight {
+      background: #ffff99;
+      font-weight: bold;
+    }
+    .break {
+      background: #e6e6e6;
+      font-style: italic;
+    }
+    .header {
+      text-align: center;
+      font-weight: bold;
+      padding: 10px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>ABES ENGINEERING COLLEGE</h2>
+  <h3>CLASS TIME TABLE</h3>
+  <div class="header">
+    Department of COMPUTER SCIENCE<br>
+    W.E.F: 22nd August 2025 | Session 2025-26, Odd Semester
+  </div>
+  <div class="header">
+    Course: B.Tech | Semester/Section – 5th A/B/C/D<br>
+    Class Room No.: KC-602, KC-604, KC-605, KC-607
+  </div>
+
+  <table>
+    <tr>
+      <th>Day</th>
+      <th>Sec</th>
+      <th>1 (8:50-9:40)</th>
+      <th>2 (9:40-10:30)</th>
+      <th>3 (10:40-11:30)</th>
+      <th>4 (11:30-12:20)</th>
+      <th>5 (12:20-1:10)</th>
+      <th class="break">1:10-2:00 PM<br>BREAK</th>
+      <th>6 (2:00-2:50)</th>
+      <th>7 (2:50-3:40)</th>
+      <th>8 (3:40-4:30)</th>
+    </tr>
+
+    <!-- MONDAY -->
+    <tr><td rowspan="4">Monday</td>
+      <td>A</td><td>BCS501/DBMS/KC-602</td><td>BCS502/OS/KC-602</td><td>BCS503/CN/KC-602</td><td>BCS504/AI/KC-602</td><td>BCS505/SE/KC-602</td><td class="break">LUNCH</td><td>BCS501/DBMS/KC-602</td><td>BCS502/OS/KC-602</td><td>DSA Training/KC-407</td></tr>
+    <tr><td>B</td><td>BCS503/OS/KC-604</td><td>BCS504/AI/KC-604</td><td>BCS505/SE/KC-604</td><td class="highlight">QA/LR (Habib Sir)/KC-604</td><td>FSD Training/VV & Raj/KC-407</td><td class="break">LUNCH</td><td>BCS501/DBMS/KC-604</td><td>BCS502/OS/KC-604</td><td>DSA Training/KC-407</td></tr>
+    <tr><td>C</td><td>BCS501/DBMS/KC-605</td><td>BCS502/OS/KC-605</td><td>BCS503/CN/KC-605</td><td>BCS504/AI/KC-605</td><td>BCS505/SE/KC-605</td><td class="break">LUNCH</td><td>BCS501/DBMS/KC-605</td><td>BCS502/OS/KC-605</td><td>DSA Training/KC-407</td></tr>
+    <tr><td>D</td><td>BCS503/OS/KC-607</td><td>BCS504/AI/KC-607</td><td>BCS505/SE/KC-607</td><td>BCS501/DBMS/KC-607</td><td>FSD Training/VV & Raj/KC-407</td><td class="break">LUNCH</td><td>BCS502/OS/KC-607</td><td>BCS503/CN/KC-607</td><td>DSA Training/KC-407</td></tr>
+
+    <!-- TUESDAY -->
+    <tr><td rowspan="4">Tuesday</td>
+      <td>A</td><td>DSA Training/KC-407</td><td>BCS502/OS/KC-602</td><td>BCS503/CN/KC-602</td><td class="highlight">QA/LR (Habib Sir)/KC-602</td><td>BCS504/AI/KC-602</td><td class="break">LUNCH</td><td>BCS505/SE/KC-602</td><td>BCS501/DBMS/KC-602</td><td>BCS502/OS/KC-602</td></tr>
+    <tr><td>B</td><td>BCS501/DBMS/KC-604</td><td>BCS502/OS/KC-604</td><td>DSA Training/KC-407</td><td>QA/LR (Habib Sir)/KC-604</td><td>BCS503/CN/KC-604</td><td class="break">LUNCH</td><td>BCS504/AI/KC-604</td><td>BCS505/SE/KC-604</td><td>BCS501/DBMS/KC-604</td></tr>
+    <tr><td>C</td><td>BCS502/OS/KC-605</td><td>BCS503/CN/KC-605</td><td>BCS504/AI/KC-605</td><td class="highlight">QA/LR (Habib Sir)/KC-605</td><td>DSA Training/KC-407</td><td class="break">LUNCH</td><td>BCS505/SE/KC-605</td><td>BCS501/DBMS/KC-605</td><td>BCS502/OS/KC-605</td></tr>
+    <tr><td>D</td><td>BCS503/CN/KC-607</td><td>BCS504/AI/KC-607</td><td>BCS505/SE/KC-607</td><td class="highlight">QA/LR (Habib Sir)/KC-607</td><td>BCS501/DBMS/KC-607</td><td class="break">LUNCH</td><td>BCS502/OS/KC-607</td><td>BCS503/CN/KC-607</td><td>DSA Training/KC-407</td></tr>
+
+    <!-- WEDNESDAY -->
+    <tr><td rowspan="4">Wednesday</td>
+      <td>A</td><td>SOUP Lab (Ritu Gupta)/Lab-8</td><td>BCS501/DBMS/KC-602</td><td class="highlight">Domain Training/KC-407</td><td>Domain Training/KC-407</td><td>Domain Training/KC-407</td><td class="break">LUNCH</td><td>FSD Training/Sushil Bajpai/FDC Lab-2/F7</td><td>BCS502/OS/KC-602</td><td>DSA Training/KC-407</td></tr>
+    <tr><td>B</td><td>FSD Training/PSR & Ritu/Lab-10/F7</td><td>BCS502/OS/KC-604</td><td class="highlight">Domain Training/KC-407</td><td>Domain Training/KC-407</td><td>Domain Training/KC-407</td><td class="break">LUNCH</td><td>DSA Training/KC-407</td><td>BCS503/CN/KC-604</td><td>BCS501/DBMS/KC-604</td></tr>
+    <tr><td>C</td><td>BCS501/DBMS/KC-605</td><td>BCS502/OS/KC-605</td><td class="highlight">Domain Training/KC-407</td><td>Domain Training/KC-407</td><td>Domain Training/KC-407</td><td class="break">LUNCH</td><td>BCS503/CN/KC-605</td><td>BCS504/AI/KC-605</td><td>DSA Training/KC-407</td></tr>
+    <tr><td>D</td><td>BCS503/OS/KC-607</td><td>BCS504/AI/KC-607</td><td class="highlight">Domain Training/KC-407</td><td>Domain Training/KC-407</td><td>Domain Training/KC-407</td><td class="break">LUNCH</td><td>BCS505/SE/KC-607</td><td>BCS501/DBMS/KC-607</td><td>DSA Training/KC-407</td></tr>
+
+    <!-- THURSDAY -->
+    <tr><td rowspan="4">Thursday</td>
+      <td>A</td><td class="highlight">QA/LR (Habib Sir)/KC-602</td><td>BCS502/OS/KC-602</td><td>BCS503/CN/KC-602</td><td>BCS504/AI/KC-602</td><td>BCS505/SE/KC-602</td><td class="break">LUNCH</td><td>Applied AI Training/ATDC-Lab7</td><td>Applied AI Training/ATDC-Lab7</td><td>Applied AI Training/ATDC-Lab7</td></tr>
+    <tr><td>B</td><td>DSA Training/KC-407</td><td>BCS503/CN/KC-604</td><td>BCS504/AI/KC-604</td><td>BCS505/SE/KC-604</td><td>BCS501/DBMS/KC-604</td><td class="break">LUNCH</td><td>Applied AI Training/ATDC-Lab7</td><td>Applied AI Training/ATDC-Lab7</td><td>Applied AI Training/ATDC-Lab7</td></tr>
+    <tr><td>C</td><td>BCS501/DBMS/KC-605</td><td>BCS502/OS/KC-605</td><td>BCS503/CN/KC-605</td><td>BCS504/AI/KC-605</td><td>BCS505/SE/KC-605</td><td class="break">LUNCH</td><td>Applied AI Training/ATDC-Lab7</td><td>Applied AI Training/ATDC-Lab7</td><td>Applied AI Training/ATDC-Lab7</td></tr>
+    <tr><td>D</td><td>SOUP Lab (Ritu Gupta)/KC-607</td><td>BCS502/OS/KC-607</td><td>BCS503/CN/KC-607</td><td class="highlight">QA/LR (Habib Sir)/KC-607</td><td>BCS504/AI/KC-607</td><td class="break">LUNCH</td><td>Applied AI Training/ATDC-Lab7</td><td>Applied AI Training/ATDC-Lab7</td><td>Applied AI Training/ATDC-Lab7</td></tr>
+
+    <!-- FRIDAY -->
+    <tr><td rowspan="4">Friday</td>
+      <td>A</td><td>BCS503/OS (Lab)</td><td>BCS504/AI/KC-602</td><td>FSD Training/Sushil Bajpai/F7</td><td>BCS502/OS/KC-602</td><td>DSA Training/KC-407</td><td class="break">LUNCH</td><td>BCS505/SE/KC-602</td><td>BCS501/DBMS/KC-602</td><td>BCS503/CN/KC-602</td></tr>
+    <tr><td>B</td><td>FSD Training/PSR/Lab-11/F7</td><td>BCS502/OS/KC-604</td><td>BCS504/AI/KC-604</td><td>DSA Training/KC-407</td><td>BCS505/SE/KC-604</td><td class="break">LUNCH</td><td>BCS503/CN/KC-604</td><td>BCS501/DBMS/KC-604</td><td>BCS502/OS/KC-604</td></tr>
+    <tr><td>C</td><td>BCS502/OS/KC-605</td><td>BCS503/CN/KC-605</td><td>FSD Training/Qubit/Mittal Lab-6</td><td>BCS504/AI/KC-605</td><td>DSA Training/KC-407</td><td class="break">LUNCH</td><td>BCS505/SE/KC-605</td><td>BCS501/DBMS/KC-605</td><td>BCS502/OS/KC-605</td></tr>
+    <tr><td>D</td><td>DSA Training/KC-407</td><td>BCS503/CN/KC-607</td><td>FSD Training/Qubit/Mittal Lab-6</td><td>BCS504/AI/KC-607</td><td>BCS505/SE/KC-607</td><td class="break">LUNCH</td><td>BCS501/DBMS/KC-607</td><td>BCS502/OS/KC-607</td><td>BCS503/CN/KC-607</td></tr>
+  </table>
+</body>
+</html>
