@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>B.Tech Admission - Student Registration Form</title>
+  <style>
+    html,body{
+      height:100%;
+      margin:0;
+      background:#e9eef3;
+      font-family: "Times New Roman", Georgia, serif;
+      color: #111;
+    }
+    .container{
+      max-width: 900px;
+      margin: 28px auto;
+      background: #ffffff;
+      border: 2px solid #cfcfcf;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+      padding: 22px 26px;
+    }
+    h1{
+      margin:0 0 14px 0;
+      font-size: 30px;
+      font-weight:700;
+      color: #111;
+    }
+    fieldset{
+      margin-top:14px;
+      border: 1px solid #cfcfcf;
+      padding: 12px 14px 16px;
+      background: #fff;
+    }
+    legend{
+      font-weight:700;
+      padding: 0 8px;
+      font-size: 16px;
+    }
+    .row{
+      display: grid;
+      grid-template-columns: 160px 1fr;
+      align-items: center;
+      column-gap:14px;
+      row-gap:8px;
+      margin: 8px 0;
+    }
+    label{
+      font-size: 15px;
+      color: #333;
+    }
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    select,
+    textarea {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 7px 8px;
+      font-size: 14px;
+      border: 1px solid #bdbdbd;
+      background: #fff;
+      outline: none;
+    }
+    input[type="text"]::placeholder,
+    input[type="email"]::placeholder,
+    input[type="tel"]::placeholder {
+      color: #9a9a9a;
+    }
+    textarea{
+      min-height:72px;
+      resize: vertical;
+    }
+    .date-input{
+      display:flex;
+      gap:8px;
+      align-items:center;
+    }
+    .date-input input{
+      width:200px;
+    }
+    select{
+      appearance: auto;
+    }
+    @media (max-width:560px){
+      .row { grid-template-columns: 1fr; }
+      label { margin-bottom:4px; }
+    }
+    .hint { font-size:12px; color:#666; margin-top:10px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>B.Tech Admission - Student Registration Form</h1>
+
+    <form action="#" method="post" autocomplete="off">
+      
+      <fieldset>
+        <legend>Personal Details</legend>
+
+        <div class="row">
+          <label for="firstName">First Name:</label>
+          <input id="firstName" name="firstName" type="text" placeholder="">
+        </div>
+
+        <div class="row">
+          <label for="lastName">Last Name:</label>
+          <input id="lastName" name="lastName" type="text" placeholder="">
+        </div>
+
+        <div class="row">
+          <label for="dob">Date of Birth:</label>
+          <div class="date-input">
+           
+            <input id="dob" name="dob" type="text" placeholder="dd-mm-yyyy" />
+            
+            <span aria-hidden="true" style="font-size:18px;opacity:0.6;">📅</span>
+          </div>
+        </div>
+
+        <div class="row">
+          <label for="gender">Gender:</label>
+          <select id="gender" name="gender">
+            <option value="">—Select—</option>
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+            <option value="other">Other</option>
+            <option value="na">Prefer not to say</option>
+          </select>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Contact Details</legend>
+
+        <div class="row">
+          <label for="email">Email:</label>
+          <input id="email" name="email" type="email" placeholder="">
+        </div>
+
+        <div class="row">
+          <label for="mobile">Mobile Number:</label>
+          <input id="mobile" name="mobile" type="tel" placeholder="">
+        </div>
+
+        <div class="row" style="align-items:start;">
+          <label for="address">Address:</label>
+          <textarea id="address" name="address" placeholder=""></textarea>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Academic Details</legend>
+
+        <div class="row">
+          <label for="board12">12th Board:</label>
+          <input id="board12" name="board12" type="text" placeholder="">
+        </div>
+      </fieldset>
+
+      <div style="margin-top:12px;">
+        <button type="submit" style="padding:8px 14px;font-size:14px;">Submit</button>
+        <span class="hint">This is a static demo form — change action="" to post somewhere.</span>
+      </div>
+    </form>
+  </div>
+</body>
+</html>
